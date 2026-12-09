@@ -1,22 +1,22 @@
 {
-    "activeFile": "level7.tmj",
+    "activeFile": "level0.tmj",
     "expandedProjectPaths": [
         "."
     ],
     "fileStates": {
         "level0.tmj": {
             "expandedObjectLayers": [
-                4,
-                5,
-                7,
                 8,
-                6
+                7,
+                6,
+                4,
+                5
             ],
-            "scale": 2.3893,
-            "selectedLayer": 6,
+            "scale": 10.8306,
+            "selectedLayer": 5,
             "viewCenter": {
-                "x": 4073.368769095551,
-                "y": 214.07943749215252
+                "x": 2400.0055398592876,
+                "y": 448.036119882555
             }
         },
         "level1.tmj": {
@@ -38,52 +38,64 @@
             "scale": 1.9931,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 199.18719582559837,
-                "y": 331.3933069088355
+                "x": 2351.863930560434,
+                "y": 447.79489237870655
             }
         },
         "level3.tmj": {
             "scale": 2,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 760,
-                "y": 328.75
+                "x": 2592.25,
+                "y": 448.25
             }
         },
         "level4.tmj": {
+            "expandedObjectLayers": [
+                8
+            ],
             "scale": 0.8289,
             "selectedLayer": 7,
             "viewCenter": {
-                "x": 525.3951019423332,
-                "y": 543.4913741102666
+                "x": 2448.4256243213895,
+                "y": 448.184340692484
             }
         },
         "level7.tmj": {
             "expandedObjectLayers": [
+                4,
                 5
             ],
             "scale": 1.506,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 2041.832669322709,
-                "y": 261.9521912350598
+                "x": 3520.2523240371847,
+                "y": 443.8911022576361
             }
         },
         "objects.tsj": {
             "dynamicWrapping": true,
-            "scaleInDock": 1
+            "scaleInDock": 2.0429
         },
         "tiles.tsj": {
             "dynamicWrapping": false,
-            "scaleInDock": 1
+            "scaleInDock": 3.7246
         }
     },
     "map.lastUsedFormat": "json",
     "openFiles": [
-        "level7.tmj"
+        "level7.tmj",
+        "level0.tmj",
+        "level2.tmj",
+        "level3.tmj",
+        "level4.tmj"
     ],
     "project": "amber.tiled-project",
     "recentFiles": [
-        "level7.tmj"
+        "level7.tmj",
+        "level4.tmj",
+        "level3.tmj",
+        "level2.tmj",
+        "level0.tmj"
     ]
 }

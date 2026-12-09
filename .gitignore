@@ -4,3 +4,4 @@ tests/edge-cdp/
 *.log
 dist/
 .DS_Store
+tools/butler/
