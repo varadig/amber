@@ -2,6 +2,8 @@
 
 **English** · [Magyar](README.hu.md)
 
+![Ämber gameplay](docs/media/amber.gif)
+
 A C64-inspired, amber-monochrome monitor platformer (HaxeFlixel 6.2.1, HTML5). Collect atom particles, bring a key down from the tower, hop over enemies, and reach the door. Ten puzzle-driven levels, progressing from part to part and companion to companion. The music and sounds are synthesized from Amiga/C64-style MOD code, and there are no image or sound files.
 
 ## Controls
